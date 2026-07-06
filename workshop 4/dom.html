@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <h1>มหาวิทยาลัยราชภัฏนครปฐม</h1>
+        <p class="welcome">ยินดีต้อนรับ</p>
+        <p id = "message">สาขาวิทยาการคอมพิวเตอร์</p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <img src="img/Npru-logo.png">
+        <script>
+            const imgElem=document.querySelector("img");
+            imgElem.src="img/sci.jpg";
+            imgElem.setAttribute("hight","200");
+            const element1=document.getElementById("message");
+            element1.innerHTML="<strong>Computer Science</strong>";
+
+            const element2=document.querySelector(".welcome");
+            element2.textContent+="NPRU";
+
+            const element3=document.querySelectorAll("p");
+            element3.forEach((element1) =>{
+                element1.textContent = "xxxxxxxxxxxxxx";
+                element1.style.color = "skyblue";
+                element1.style.fontSize = "40px";
+            });
+
+            const nerElem = document.createElement("h2");
+            nerElem.textContent = "Computer Science @ NPRU";
+            document.body.appendChild(nerElem);
+            lastElem.remove();
+        </script>
+</body>
+</html>

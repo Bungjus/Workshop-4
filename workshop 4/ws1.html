@@ -1,0 +1,20 @@
+<html>
+    <head>
+        
+    </head>
+    <body>
+        <button>blue</button>
+        <button>red</button>
+        <button>green</button>
+        <button>skyblue</button>
+        <button>black</button>
+        <script>
+            const btns = document.querySelectorAll("button");
+            btns.forEach(btn =>{
+                btn.addEventListener("mouseover",()=>{
+                    document.body.style.backgroundColor = btn.textContent;
+                });
+            });
+        </script> 
+    </body> 
+</html>
